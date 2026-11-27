@@ -1,6 +1,6 @@
 class Solution {
     public int longestConsecutive(int[] nums) {
-        HashSet<Integer>set=new HashSet<>();
+        HashSet<Integer> set=new HashSet<>();
         for(int num:nums){
             set.add(num);
         }
@@ -11,7 +11,6 @@ class Solution {
             if(!set.contains(n-1)){
                 currentnum=n;
                 currentlen=1;
-
             }
             while(set.contains(currentnum+1)){
                 currentnum+=1;

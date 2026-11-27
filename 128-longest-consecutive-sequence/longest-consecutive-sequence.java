@@ -11,13 +11,14 @@ class Solution {
             if(!set.contains(n-1)){
                 currentnum=n;
                 currentlen=1;
-            }
+            
             while(set.contains(currentnum+1)){
                 currentnum+=1;
                 currentlen+=1;
             }
             maxlen=Math.max(maxlen,currentlen);
         }
+        } 
         return maxlen;
         
     }
